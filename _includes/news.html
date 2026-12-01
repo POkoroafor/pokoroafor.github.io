@@ -4,10 +4,10 @@
             {% if site.news != blank -%} 
             <div class="table-responsive">
               <table class="table table-sm table-borderless">
-              {%- assign news = site.news | reverse -%} 
+              {%- assign news = site.news | sort: "date" | reverse -%}
               {% for item in news limit: site.news_limit %} 
                 <tr>
-                  <th scope="row">{{ item.date | date: "%b %-d, %Y" }}</th>
+                  <th scope="row">{{ item.event_date | default: item.date | date: "%b %-d, %Y" }}</th>
                   <td>
                     {% if item.inline -%} 
                       {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}

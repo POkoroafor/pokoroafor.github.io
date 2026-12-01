@@ -33,6 +33,10 @@ layout: default
             {{ content }}
           </div>
 
+          {% if page.research -%}
+            {% include research_overview.html %}
+          {%- endif %}
+
           {% if page.news -%}
           <!-- News -->
           {%- include news.html %}
