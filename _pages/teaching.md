@@ -2,17 +2,28 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Work in progress #Materials for courses you taught. Replace this text with your description.
+description: Guest lectures and teaching experience.
 nav: true
 ---
 
-I have a strong passion for teaching and have actively pursued opportunities to do so throughout both my undergraduate years at Harvey Mudd College and graduate studies at Cornell University. I have gained valuable experience as a teaching assistant, tutor, and grader, and below is a list of my teaching positions.
+## Harvard University
 
-**At Cornell**
-- CS 6789: Foundations of Reinforcement Learning (Fall 2021, Spring 2023)
-- CS 4820: Introduction to Analysis of Algorithms (Spring 2022)
+**Guest lecture**
 
-**At Harvey Mudd**
+- **CS 2824: Foundations of Reinforcement Learning.** I gave a guest lecture on “Learning for Downstream Decision Making” on March 12, 2026. [Course schedule](https://harvard-cs2824-s26.github.io/2026/)
+
+## Cornell University
+
+**Teaching assistant**
+
+- [CS 6828: Foundations of Responsible Machine Learning](https://www.cs.cornell.edu/courses/cs6828/2024fa/) (Fall 2024)
+- CS 6789: Foundations of Reinforcement Learning ([Fall 2021](https://wensun.github.io/CS6789_fall_2021.html), [Spring 2023](https://wensun.github.io/CS6789_spring_2023.html))
+- [CS 4820: Introduction to Analysis of Algorithms](https://classes.cornell.edu/browse/roster/SP22/class/CS/4820) (Spring 2022)
+
+## Harvey Mudd College
+
+**Teaching assistant** (Fall 2017 to Spring 2020)
+
 - MATH 055: Discrete Mathematics
 - MATH 171: Abstract Algebra
 - MATH 172: Abstract Algebra II: Representation Theory
@@ -20,4 +31,3 @@ I have a strong passion for teaching and have actively pursued opportunities to 
 - CS 140: Algorithms
 - CS 181D: Complexity Theory
 - PHYS 24: Mechanics and Wave Motion
-
